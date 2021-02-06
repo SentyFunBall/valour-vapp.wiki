@@ -1,1 +1,0 @@
-.vapp, or Valour APPlication is the custom file used by the VAPP interpreter, which then gets sent to the Valour servers. .vapp files are made in the [insert IDE name here] IDE.
