@@ -1,0 +1,1 @@
+Hi! The wiki can be found inside of Nautilus. On the home screen, click on "VAPP Wiki" to open up the wiki.
